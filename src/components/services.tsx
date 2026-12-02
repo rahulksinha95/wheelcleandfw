@@ -8,11 +8,12 @@ import { DEVICES } from "@/lib/data";
 
 const IMAGES = [
   "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_manual.jpeg",
-  "https://images.pexels.com/photos/8127701/pexels-photo-8127701.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/18681259/pexels-photo-18681259.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/34924219/pexels-photo-34924219.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/6284828/pexels-photo-6284828.jpeg?auto=compress&cs=tinysrgb&w=800",
-  "https://images.pexels.com/photos/6195461/pexels-photo-6195461.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_power.jpeg",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_scooter.jpeg",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_sports.jpeg",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_handcycle.jpeg",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_walker.jpeg",
+	"https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_cane.jpeg",
 ];
 
 export default function Services() {
