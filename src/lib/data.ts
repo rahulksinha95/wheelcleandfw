@@ -115,22 +115,27 @@ export const DEVICES = [
   {
     id: "manual",
     name: "Manual Wheelchairs",
-    description: "Standard and lightweight folding frames, cleaned down to the spokes.",
+    description: "Standard and lightweight folding or rigid frames, power-assist, hospital chairs, and more.",
   },
   {
     id: "power",
     name: "Power Wheelchairs",
-    description: "Full body frames, controllers and upholstery — handled with care.",
+    description: "All power wheelchairs, including head/chin control, pediatric, and lightweight.",
   },
   {
     id: "scooter",
     name: "Mobility Scooters",
-    description: "Base plates, wheels, seat and chassis washed and sanitized.",
+    description: "Motorized scooters are thoroughly cleaned and sanitized",
   },
   {
     id: "sports",
     name: "Sports Wheelchairs",
-    description: "Sport and racing chairs detailed without wrecking the finish.",
+    description: "Sports wheelchair including rugby, basketball, tennis, racing, and more",
+  },
+	{
+    id: "handcycle",
+    name: "Handcycles",
+    description: "We will thoroughly clean and detail your handcycle, ensuring all electronics are kept free of water and cleaning product.",
   },
   {
     id: "walker",
