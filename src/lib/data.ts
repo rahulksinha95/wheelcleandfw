@@ -51,7 +51,7 @@ export const TIERS: Tier[] = [
   {
     id: "standard",
     name: "The Standard",
-    price: 75,
+    price: 59 PROMO,
     oldPrice: 79,
     duration: "~45 min",
     blurb: "Our most-requested clean — for that 'brand new chair' look & feel.",
