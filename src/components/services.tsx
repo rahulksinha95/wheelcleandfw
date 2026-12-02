@@ -7,7 +7,7 @@ import SectionHeading from "@/components/section-heading";
 import { DEVICES } from "@/lib/data";
 
 const IMAGES = [
-  "https://images.pexels.com/photos/8543045/pexels-photo-8543045.jpeg?auto=compress&cs=tinysrgb&w=800",
+  "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Devices/IMG_manual.jpeg",
   "https://images.pexels.com/photos/8127701/pexels-photo-8127701.jpeg?auto=compress&cs=tinysrgb&w=800",
   "https://images.pexels.com/photos/18681259/pexels-photo-18681259.jpeg?auto=compress&cs=tinysrgb&w=800",
   "https://images.pexels.com/photos/34924219/pexels-photo-34924219.jpeg?auto=compress&cs=tinysrgb&w=800",
