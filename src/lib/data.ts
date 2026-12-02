@@ -51,14 +51,15 @@ export const TIERS: Tier[] = [
   {
     id: "standard",
     name: "The Standard",
-    price: 59 PROMO,
+    price: 59,
     oldPrice: 79,
     duration: "~45 min",
-    blurb: "Our most-requested clean — for that 'brand new chair' look & feel.",
+    blurb: "Our most thorough clean — for that 'brand new chair' look & feel. HOLIDAY LAUNCH SPECIAL $59",
     features: [
-      "Everything in The Essential",
-      "Full frame, tire, & footplate detailing",
-      "Deep caster cleaning (hair/fur /dirt removal)",
+      "Everything in the Essential, plus:",
+      "Full Detailing Service: Frame/tread/components using tools and compressed air",
+      "Deep caster clearance (wound hair/fur/debris extraction)",
+			"Oil polish for shine and protection",
       "Thorough sanitization",
     ],
     popular: true,
@@ -69,10 +70,10 @@ export const TIERS: Tier[] = [
     price: 109,
     duration: "~60 min",
     blurb:
-      "For chairs with significant dirt, dust, grime or other substances. Everything in The Standard, plus an extra deep-clean pass.",
+      "For chairs with significant grime, dirt, mud, or debris.",
     features: [
-      "Everything in The Deluxe",
-      "Extra deep-clean pass over the full frame",
+      "Everything in the Standard, plus:",
+      "A second deep-clean pass over the full frame & tire treads",
       "Grime, dust & substance removal",
       "Thorough sanitization",
     ],
@@ -93,7 +94,7 @@ export const ADDONS: AddOn[] = [
     name: "Oil Treatment",
     price: 5,
     description:
-      "All-natural, skin-safe oil applied to hinges, pivot points and caster bearings for a noticeably smoother roll. Oil also applied to plastic, metal, or carbon-fiber surfaces for added shine and protection.",
+      "All-natural, skin-safe oil applied to hinges, pivot points (like armrests and joysticks), and caster bearings for a noticeably smoother roll. Oil also applied over metal and plastic surfaces for added shine and protection.",
   },
   {
     id: "cushion-cleaning",
