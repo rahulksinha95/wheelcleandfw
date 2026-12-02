@@ -9,21 +9,25 @@ import { ArrowRightIcon, PhoneIcon } from "@/components/icons";
 
 const SLIDES = [
   {
-    src: "https://images.pexels.com/photos/8543045/pexels-photo-8543045.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "People in wheelchairs",
+    src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_3800.jpeg",
+    alt: "Wheelchair backrest",
   },
   {
-    src: "https://images.pexels.com/photos/8127701/pexels-photo-8127701.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Person in wheelchair",
+    src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_3591.jpeg",
+    alt: "WheelCleanDFW team & client",
   },
   {
-    src: "https://images.pexels.com/photos/18681259/pexels-photo-18681259.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Elderly person on mobility scooter",
+    src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_3587.jpeg",
+    alt: "Cleaned power wheelchair",
   },
   {
-    src: "https://images.pexels.com/photos/34924219/pexels-photo-34924219.jpeg?auto=compress&cs=tinysrgb&w=1200",
-    alt: "Wheelchair basketball",
+    src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1582.jpeg",
+    alt: "Power wheelchair cleaning in progress",
   },
+	{
+		src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1581.jpeg",
+		alt: "Ankle strap cleaning in progress",
+	},
 ];
 
 export default function Hero() {
@@ -57,7 +61,7 @@ export default function Hero() {
               transition={{ delay: 0.2 }}
               className="mb-6 text-sm font-bold uppercase tracking-[0.2em] text-accent"
             >
-              Mobile Wheelchair Cleaners · Dallas/Fort Worth
+              Mobile Wheelchair Cleaning · DFW
             </motion.p>
 
             <motion.h1
