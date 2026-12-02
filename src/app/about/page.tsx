@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import AboutContent from "@/components/about-content";
 
 export const metadata: Metadata = {
-  title: "About WheelClean DFW",
+  title: "About WheelCleanDFW",
   description:
-    "Learn about WheelClean DFW — mobile wheelchair and mobility equipment cleaning serving the Dallas / Fort Worth metroplex.",
+    "Learn about WheelCleanDFW — mobile wheelchair and mobility equipment cleaning service in Dallas/Fort Worth.",
 };
 
 export default function AboutPage() {
