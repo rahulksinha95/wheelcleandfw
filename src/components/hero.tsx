@@ -28,6 +28,18 @@ const SLIDES = [
 		src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1581.jpeg",
 		alt: "Ankle strap cleaning in progress",
 	},
+	{
+		src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1583.jpeg",
+		alt: "Footplate cleaning in progress",
+	},
+	{
+		src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1584.jpeg",
+		alt: "Manual chair tire cleaning in progress",
+	},
+	{
+		src: "https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1585.jpeg",
+		alt: "Cleaned manual wheelchair",
+	},
 ];
 
 export default function Hero() {
