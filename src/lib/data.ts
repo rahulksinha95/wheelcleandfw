@@ -167,21 +167,21 @@ export const STEPS = [
 
 export const TESTIMONIALS = [
   {
-    name: "Justin R",
-    location: "Fort Worth",
-    text: "Wheel Clean DFW made my power chair look brand new right in my driveway. Easy process and total peace of mind!",
+    name: "RK Sinha",
+    location: "Rowlett | Google Review",
+    text: "WheelCleanDFW made my power chair look brand new right in my driveway. Easy process and great cleaning",
     rating: 5,
   },
   {
     name: "Elena R.",
     location: "Plano",
-    text: "The deep steam sanitization removed months of outdoor grime from my son's sports chair. Exceptional local service.",
+    text: "Very happy with the service!",
     rating: 5,
   },
   {
     name: "David K.",
     location: "Arlington",
-    text: "Prompt, respectful, and thorough. Having clean wheels makes such a big difference inside our home environment.",
+    text: "Prompt, respectful, and thorough. Having a clean wheelchair makes such a big difference inside our home.",
     rating: 5,
   },
 ];
@@ -192,10 +192,15 @@ export const FAQS = [
     answer:
       "No — you're not required to transfer out of your wheelchair for any base tier cleaning. The only exception is the optional cushion cleaning, which needs you out of the chair briefly.",
   },
+{
+    question: "How soon can I book?",
+    answer:
+      "You can book a cleaning at least 1 day in advance.",
+  },
   {
     question: "What products do you use?",
     answer:
-      "We use skin-safe, mon-toxic, eco-friendly materials for all of our cleanings — safe for you, safe for kids and pets, and safe for your equipment.",
+      "We use skin-safe, non-toxic, eco-friendly materials for all of our cleanings — safe for you, safe for kids and pets, and safe for your equipment. Please contact us for complete products list.",
   },
   {
     question: "How long does a cleaning take?",
@@ -215,6 +220,6 @@ export const FAQS = [
   {
     question: "How do I schedule?",
     answer:
-      `Call or text ${CONTACT.phoneDisplay}, or submit the scheduling form. We'll reach out ASAP to set up your on-site cleaning.`,
+      `Call or text ${CONTACT.phoneDisplay}, use the scheduling widget on the homepage, or submit the scheduling form. We'll reach out ASAP to set up your on-site cleaning.`,
   },
 ];
