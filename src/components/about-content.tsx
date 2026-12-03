@@ -84,12 +84,13 @@ export default function AboutContent() {
                 Founded by a wheelchair user, for wheelchair users
               </h2>
               <p className="mt-6 text-base leading-relaxed text-slate-600">
-                WheelCleanDFW was started by two friends: Rahul, a daily wheelchair user, and Mitch, a homecare attendant for people with disabilities.<br />
-                Knowing firsthand the importance of regular wheelchair cleaning—and the confidence that comes with rolling fresh—Rahul decided to bring convenient, affordable wheelchair & mobility device cleaning to DFW.
+                WheelCleanDFW was started by two friends: Rahul, a wheelchair user, and Mitch, a homecare attendant.</p>
+              <p className="mt-6 text-base leading-relaxed text-slate-600">
+								Knowing firsthand the importance of regular wheelchair cleaning - and the confidence that comes with sitting in a clean chair - Rahul wanted to bring convenient, affordable wheelchair & mobility device cleaning to DFW.
               </p>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
-                Together with Mitch, they started WheelCleanDFW-
-                a fully mobile wheelchair/mobility device cleaning & detailing service for the Dallas–Fort Worth community.
+                Together, they started WheelCleanDFW-
+                a fully mobile wheelchair & mobility device cleaning & detailing service for the local community.
               </p>
               <p className="mt-4 text-base leading-relaxed text-slate-600">
                 We provide service for all types of wheelchairs, walkers, rollators, strollers, canes and more!
@@ -105,8 +106,8 @@ export default function AboutContent() {
               className="relative"
             >
               <Image
-                src="https://images.pexels.com/photos/8543045/pexels-photo-8543045.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                alt="People in wheelchairs"
+                src="https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1607.jpeg"
+                alt="Rahul, Mitch, and Alto"
                 width={1200}
                 height={900}
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
