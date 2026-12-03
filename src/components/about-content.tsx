@@ -109,7 +109,7 @@ export default function AboutContent() {
                 src="https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1607.jpeg"
                 alt="Rahul, Mitch, and Alto"
                 width={1200}
-                height={900}
+                height={1200}
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
               />
             </motion.div>
@@ -200,7 +200,7 @@ export default function AboutContent() {
               })}
             </div>
 						<p className="mt-5 text-base leading-relaxed text-slate-600">
-              Don't see your city? We currently require a $25 travel fee for all bookings outside of our service area to accommodate gas and travel time.
+              We currently require a $25 travel fee for all bookings outside of our service area to accommodate for gas and travel time. 
             </p>
           </motion.div>
         </div>
