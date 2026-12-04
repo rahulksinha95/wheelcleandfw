@@ -69,6 +69,10 @@ export default function ScheduleForm() {
       transition={{ duration: 0.7, delay: 0.15, ease: [0.21, 0.47, 0.32, 0.98] }}
       className="rounded-[2rem] border border-slate-200 bg-white p-7 shadow-xl shadow-ink/5 sm:p-10"
     >
+              <h2 className="font-display text-lg font-bold text-ink">
+                Prefer to talk it through?
+              </h2>
+
       <div className="grid gap-5 sm:grid-cols-2">
         <div className="sm:col-span-2">
           <label htmlFor="name" className="mb-2 block text-sm font-bold text-ink">
