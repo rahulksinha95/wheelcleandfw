@@ -1,4 +1,4 @@
-import { ADDONS, CONTACT, DEVICES, TIERS } from "@/lib/data";
+import { ADDONS, CONTACT, DEVICES, TIERS, SERVICE_CITIES } from "@/lib/data";
 
 export type ChatAction = {
   label: string;
@@ -207,7 +207,7 @@ export const INTENTS: Intent[] = [
       /where|area|areas|city|cities|dallas|fort worth|dfw|metroplex|zip|location|serve|service area|nearby|come to (my|our|us|me)/i,
     reply: {
       text: `We're fully mobile and serve the entire ${CONTACT.area}. We do require a $25 fee for travel outside of our service area. Just include your service location when you schedule and we'll get out there.`,
-      actions: [SCHEDULE_ACTION, CALL_ACTION],
+      actions: [SERVICE_ACTION, SCHEDULE_ACTION, CALL_ACTION],
     },
   },
   {
