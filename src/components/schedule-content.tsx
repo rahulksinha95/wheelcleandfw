@@ -4,7 +4,6 @@ import { motion } from "motion/react";
 import ScheduleForm from "@/components/schedule-form";
 import { CONTACT } from "@/lib/data";
 import BookingWidget from "@/components/booking-widget";
-import FloatingBookButton from "@/components/floating-book-button";
 import {
   MailIcon,
   PhoneIcon,
@@ -17,18 +16,6 @@ const NEXT_STEPS = [
   { title: "We reach out ASAP", detail: "We'll call or text to lock in a time." },
   { title: "We come to you", detail: "Fully equipped, on-site, door to chair." },
 ];
-
-		{/* Floating Book Button */}
-export default function RootLayout({ children }) {
-  return (
-    <html>
-      <body>
-        {children}
-        <FloatingBookButton />
-      </body>
-    </html>
-  );
-}
 
 export default function ScheduleContent() {
   return (
