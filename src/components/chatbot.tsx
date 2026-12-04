@@ -78,24 +78,22 @@ export default function Chatbot() {
     } else if (action.kind === "tel") {
       window.location.href = action.value;
 		} else if (action.kind === "service") {
-    // Show the service area list in the chat
     const cities = Array.isArray(action.value)
       ? action.value.join(", ")
       : action.value;
     push({
       from: "bot",
-      text: `We serve the following areas: ${cities}. A travel fee applies outside this list. Want to book?`,
-      actions: [SCHEDULE_ACTION, CALL_ACTION],
+      text: `We serve the following areas: ${cities}. A $25 travel fee applies outside this list. Want to book?`,
+      actions: [
+        { label: "Book a cleaning", kind: "schedule", value: "/schedule" },
+        { label: `Call ${CONTACT.phoneDisplay}`, kind: "tel", value: CONTACT.phoneHref },
+      ],
     });
-		} else {
+  } else {
     // link
-    const url = Array.isArray(action.value) ? action.value[0] : action.value;
-    window.open(url, "_blank", "noopener");
+    window.open(asString(action.value), "_blank", "noopener");
   }
-    } else {
-      window.open(action.value, "_blank", "noopener");
-    }
-  };
+};
 
   return (
     <>
