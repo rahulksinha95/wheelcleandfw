@@ -11,8 +11,8 @@ export default function BookingWidget() {
       const iframe = document.querySelector('.sb-widget-iframe') as HTMLIFrameElement | null;
       if (iframe && containerRef.current && iframe.parentElement !== containerRef.current) {
         containerRef.current.appendChild(iframe);
-        iframe.style.width = '100%';
-        iframe.style.height = '720px';
+        iframe.style.width = '2000px';
+        iframe.style.height = '1600px';
         iframe.style.border = 'none';
         iframe.style.display = 'block';
       }
