@@ -4,7 +4,7 @@ import Nav from "@/components/nav";
 import Footer from "@/components/footer";
 import Chatbot from "@/components/chatbot";
 import "./globals.css";
-import FloatingBookButton from "@/components/floating-book-button";
+import FloatingBookButton from "@/components/floatingbookbutton";
 
 export default function RootLayout({ children }) {
   return (
