@@ -3,6 +3,7 @@
 import { motion } from "motion/react";
 import ScheduleForm from "@/components/schedule-form";
 import { CONTACT } from "@/lib/data";
+import BookingWidget from "@/components/booking-widget";
 import {
   MailIcon,
   PhoneIcon,
@@ -65,6 +66,9 @@ export default function ScheduleContent() {
           </motion.p>
         </div>
       </section>
+
+		   {/* Booking widget */}
+      <BookingWidget />
 
       {/* form + sidebar */}
       <section className="py-16 sm:py-20">
