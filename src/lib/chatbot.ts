@@ -198,9 +198,9 @@ export const INTENTS: Intent[] = [
   {
     id: "area",
     patterns:
-      /where|area|areas|city|cities|dallas|fort worth|dfw|metroplex|zip|location|serve|nearby|come to (my|our|us|me)/i,
+      /where|area|areas|city|cities|dallas|fort worth|dfw|metroplex|zip|location|serve|service area|nearby|come to (my|our|us|me)/i,
     reply: {
-      text: `We're fully mobile and serve the entire ${CONTACT.area}. Just include your service location when you schedule and we'll get out there.`,
+      text: `We're fully mobile and serve the entire ${CONTACT.area}. We do require a $25 fee for travel outside of our service area. Just include your service location when you schedule and we'll get out there.`,
       actions: [SCHEDULE_ACTION, CALL_ACTION],
     },
   },
@@ -214,9 +214,9 @@ export const INTENTS: Intent[] = [
   },
   {
     id: "payment",
-    patterns: /pay|payment|cash|card|credit|invoice|insurance|reimburs/i,
+    patterns: /pay|payment|cash|card|credit|invoice|insurance|reimburse|method|venmo|debit|zelle|apple pay|cash app/i,
     reply: {
-      text: "Payment details are confirmed at scheduling. We accept cash, Venmo, Credit/Debit, ACH Bank Transfers, Apple Pay, and more. For the fastest answer, call or text us at (214) 702-8369 — or send a service request and we'll help you through it.",
+      text: "Payment is collected after service is completed. We Credit/Debit, ACH Transfer, Apple Pay, Venmo, Cash or Check. For the fastest answer, call or text us at (214) 702-8369 — or send a service request and we'll help you through it.",
       actions: [CALL_ACTION, SCHEDULE_ACTION],
     },
   },
@@ -235,6 +235,17 @@ export const INTENTS: Intent[] = [
     reply: {
       text: "Let's get you cleaned up! 🧼 Fill out the scheduling form — pick your tier, add any extras, and we'll reach out ASAP to set up your on-site cleaning. It takes about a minute.",
       actions: [SCHEDULE_ACTION, CALL_ACTION],
+    },
+  },
+	{
+    id: "deals",
+    patterns: /deals|coupon|coupons|promo|promos|cheaper|sales/i,
+    reply: {
+      text: "Good news! This month, get a Standard clean for only $59! That's a full mwheelchair cleaning AND detailing service done at-your-door!
+      actions: [
+			{ label: "Tell me about the Standard", kind: "ask", value: "What's in the Standard clean?" },
+        SCHEDULE_ACTION,
+      ],
     },
   },
   {
