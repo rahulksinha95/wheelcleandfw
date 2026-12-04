@@ -3,7 +3,7 @@ import { ADDONS, CONTACT, DEVICES, TIERS, SERVICE_CITIES } from "@/lib/data";
 export type ChatAction = {
   label: string;
   kind: "ask" | "link" | "schedule" | "tel" | "service";
-  value: string;
+  value: string | string[];
 };
 
 export type ChatReply = {
