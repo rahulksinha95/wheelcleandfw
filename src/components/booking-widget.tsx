@@ -1,18 +1,39 @@
 'use client';
 
+import { useEffect, useRef } from 'react';
 import Script from 'next/script';
 
 export default function BookingWidget() {
+  const containerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const moveWidget = () => {
+      const iframe = document.querySelector('.sb-widget-iframe') as HTMLIFrameElement | null;
+      if (iframe && containerRef.current && iframe.parentElement !== containerRef.current) {
+        containerRef.current.appendChild(iframe);
+        iframe.style.width = '100%';
+        iframe.style.height = '720px';
+        iframe.style.border = 'none';
+        iframe.style.display = 'block';
+      }
+    };
+
+    // Try a few times in case the iframe appears after the script finishes
+    const intervals = [300, 800, 1500, 2500];
+    const timers = intervals.map((delay) => setTimeout(moveWidget, delay));
+
+    return () => timers.forEach(clearTimeout);
+  }, []);
+
   return (
-    <section className="booking-section py-16 sm:py-20">
+    <section className="booking-section py-16 sm:py-20 bg-cream/40">
       <div className="mx-auto max-w-5xl px-5 sm:px-8">
-        <h2 className="mb-6 text-center font-display text-3xl font-bold text-ink sm:text-4xl">
+        <h2 className="mb-8 text-center font-display text-3xl font-bold text-ink sm:text-4xl">
           Schedule Your Cleaning
         </h2>
 
-        {/* Container the widget will render into */}
         <div
-          id="simplybook-widget-container"
+          ref={containerRef}
           className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg"
           style={{ minHeight: '720px' }}
         />
@@ -22,7 +43,7 @@ export default function BookingWidget() {
         src="https://widget.simplybook.me/v2/widget/widget.js"
         strategy="afterInteractive"
         onLoad={() => {
-          // @ts-expect-error - SimplybookWidget is injected by the script
+          // @ts-expect-error
           if (typeof SimplybookWidget !== 'undefined') {
             // @ts-expect-error
             new SimplybookWidget({
