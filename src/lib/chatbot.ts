@@ -2,7 +2,7 @@ import { ADDONS, CONTACT, DEVICES, TIERS } from "@/lib/data";
 
 export type ChatAction = {
   label: string;
-  kind: "ask" | "link" | "schedule" | "tel";
+  kind: "ask" | "link" | "schedule" | "tel"; | "service";
   value: string;
 };
 
@@ -32,6 +32,12 @@ const SCHEDULE_ACTION: ChatAction = {
 const CALL_ACTION: ChatAction = {
   label: `Call ${CONTACT.phoneDisplay}`,
   kind: "tel",
+  value: CONTACT.phoneHref,
+};
+
+const SERVICE_ACTION: ChatAction = {
+  label: `See service area`,
+  kind: "service",
   value: CONTACT.phoneHref,
 };
 
