@@ -7,6 +7,7 @@ import {
   WELCOME_REPLY,
   type ChatAction,
 } from "@/lib/chatbot";
+import { CONTACT } from "@/lib/data";
 
 type Message = {
   id: number;
