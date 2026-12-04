@@ -155,7 +155,7 @@ export const STEPS = [
     number: "1",
     title: "Choose Your Cleaning Tier",
     description:
-      "Select a base Tier for your cleaning: The Essential | The Standard | The Heavy",
+      "Select a base Tier for your cleaning: Essential | Standard | Heavy Duty",
   },
   {
     number: "2",
@@ -196,12 +196,12 @@ export const FAQS = [
   {
     question: "Do I have to get out of my wheelchair?",
     answer:
-      "No — you're not required to transfer out of your wheelchair for any base tier cleaning. The only exception is the optional cushion cleaning, which needs you out of the chair briefly.",
+      "You are NOT required to transfer out of your wheelchair for any base tier cleaning. Our technician is able to work while you're seated. The only exception is the optional cushion cleaning, which needs you out of the chair briefly.",
   },
 {
     question: "How soon can I book?",
     answer:
-      "You can book a cleaning at least 1 day in advance.",
+      "You can book a cleaning service at least 1 day in advance.",
   },
   {
     question: "What products do you use?",
@@ -211,12 +211,17 @@ export const FAQS = [
   {
     question: "How long does a cleaning take?",
     answer:
-      "It depends on the tier: The Essential runs about 30 minutes, The Standard about 45, and The Heavy Duty about 60. Add-ons may increase service time.",
+      "It depends on the tier: the Essential runs about 30 minutes, the Standard about 45, and the Heavy Duty about 60. Add-ons may increase service time.",
   },
   {
     question: "What areas do you serve?",
     answer:
-      `We're fully mobile and serve the ${CONTACT.area}. Our service area includes ${SERVICE_CITIES.slice(0, 14).join(", ")}, and more. A $25 travel fee is required for all bookings outside of the service area. Just give us your service location when you schedule.`,
+      `We're fully mobile and serve the ${CONTACT.area}. Our service area includes ${SERVICE_CITIES.slice(0, 14).join(", ")}, and more. A $25 travel fee is required for all bookings outside of the service area. Just provide your service address when you schedule.`,
+  },
+	{
+    question: "Do you come to hospitals?",
+    answer:
+      "Yes! Our technicians travel to hospitals, nursing homes, offices, rehab facilities, as well as residential areas.",
   },
   {
     question: "What if I need a specific service?",
@@ -227,5 +232,10 @@ export const FAQS = [
     question: "How do I schedule?",
     answer:
       `Call or text ${CONTACT.phoneDisplay}, use the scheduling widget on the homepage, or submit the scheduling form. We'll reach out ASAP to set up your on-site cleaning.`,
+  },
+	{
+    question: "What payment methods do you accept?",
+    answer:
+      "We currently accept credit/debit, ACH transfer, Apple Pay, Venmo, Zelle, Cash or Check. Payment is collected after service is completed.",
   },
 ];
