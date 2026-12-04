@@ -1,54 +1,65 @@
 'use client';
 
-export default function BookingWidget() {
-  // Full widget URL matching the settings you provided
-  const widgetSrc = "https://wheelcleandfw.simplybook.me/v2/?widget-type=iframe&theme=air&timeline=modern&datepicker=top_calendar&theme_settings[timeline_hide_unavailable]=1&theme_settings[hide_past_days]=0&theme_settings[timeline_show_end_time]=0&theme_settings[timeline_modern_display]=as_slots&theme_settings[sb_base_color]=%238d9eab&theme_settings[display_item_mode]=block&theme_settings[booking_nav_bg_color]=%238d9eab&theme_settings[body_bg_color]=%23ffffff&theme_settings[dark_font_color]=%23212528&theme_settings[light_font_color]=%23ffffff&theme_settings[btn_color_1]=%23b9c4ce&theme_settings[sb_company_label_color]=%232d4354&theme_settings[hide_img_mode]=1&theme_settings[show_sidebar]=1&theme_settings[sb_busy]=%23c7b3b3&theme_settings[sb_available]=%23ebddde";
+import Script from 'next/script';
 
+export default function BookingWidget() {
   return (
-    <section
-      className="booking-section"
-      style={{
-        padding: '4rem 1rem',
-        background: '#f8f9fa',
-        position: 'relative',
-        zIndex: 1,
-      }}
-    >
-      <div style={{ maxWidth: '920px', margin: '0 auto' }}>
-        <h2
-          style={{
-            textAlign: 'center',
-            marginBottom: '1.5rem',
-            fontSize: '2rem',
-            fontWeight: 600,
-          }}
-        >
+    <section className="booking-section py-16 sm:py-20">
+      <div className="mx-auto max-w-5xl px-5 sm:px-8">
+        <h2 className="mb-6 text-center font-display text-3xl font-bold text-ink sm:text-4xl">
           Schedule Your Cleaning
         </h2>
 
+        {/* Container the widget will render into */}
         <div
-          style={{
-            width: '100%',
-            height: '720px',
-            borderRadius: '12px',
-            overflow: 'hidden',
-            boxShadow: '0 4px 16px rgba(0,0,0,0.08)',
-            background: '#FAEDDA',
-          }}
-        >
-          <iframe
-            src={widgetSrc}
-            title="Book a WheelCleanDFW appointment"
-            style={{
-              width: '100%',
-              height: '100%',
-              border: 'none',
-              display: 'block',
-            }}
-            loading="lazy"
-          />
-        </div>
+          id="simplybook-widget-container"
+          className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-lg"
+          style={{ minHeight: '720px' }}
+        />
       </div>
+
+      <Script
+        src="https://widget.simplybook.me/v2/widget/widget.js"
+        strategy="afterInteractive"
+        onLoad={() => {
+          // @ts-expect-error - SimplybookWidget is injected by the script
+          if (typeof SimplybookWidget !== 'undefined') {
+            // @ts-expect-error
+            new SimplybookWidget({
+              widget_type: "iframe",
+              url: "https://wheelcleandfw.simplybook.me",
+              theme: "air",
+              theme_settings: {
+                timeline_hide_unavailable: "1",
+                hide_past_days: "0",
+                timeline_show_end_time: "0",
+                timeline_modern_display: "as_slots",
+                sb_base_color: "#8d9eab",
+                display_item_mode: "block",
+                booking_nav_bg_color: "#8d9eab",
+                body_bg_color: "#ffffff",
+                sb_review_image: "",
+                dark_font_color: "#212528",
+                light_font_color: "#ffffff",
+                btn_color_1: "#b9c4ce",
+                sb_company_label_color: "#b37557",
+                hide_img_mode: "1",
+                show_sidebar: "1",
+                sb_busy: "#c7b3b3",
+                sb_available: "#ebddde"
+              },
+              timeline: "modern",
+              datepicker: "top_calendar",
+              is_rtl: false,
+              app_config: {
+                clear_session: 0,
+                allow_switch_to_ada: 1,
+                predefined: { provider: "2" }
+              }
+            });
+          }
+        }}
+      />
     </section>
   );
 }
