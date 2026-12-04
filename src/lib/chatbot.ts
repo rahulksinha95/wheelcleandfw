@@ -258,7 +258,7 @@ export const INTENTS: Intent[] = [
     id: "thanks",
     patterns: /thank|thanks|thx|appreciate|great|awesome|perfect/i,
     reply: {
-      text: "You're welcome! Anything else I can help with — or shall we get your chair on the calendar?",
+      text: "You're welcome! Anything else I can help with? Or shall we get your chair on the calendar?",
       actions: [SCHEDULE_ACTION, CALL_ACTION],
     },
   },
