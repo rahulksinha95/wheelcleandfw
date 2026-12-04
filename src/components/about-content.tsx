@@ -109,7 +109,7 @@ export default function AboutContent() {
                 src="https://asiu5r52jjnfp1fp.public.blob.vercel-storage.com/Images/IMG_1607.jpeg"
                 alt="Rahul, Mitch, and Alto"
                 width={1200}
-                height={1200}
+                height={1600}
                 className="aspect-[4/3] w-full rounded-2xl object-cover"
               />
             </motion.div>
