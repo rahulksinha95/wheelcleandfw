@@ -38,7 +38,7 @@ const CALL_ACTION: ChatAction = {
 const SERVICE_ACTION: ChatAction = {
   label: `See service area`,
   kind: "service",
-  value: CONTACT.phoneHref,
+  value: SERVICE_CITIES,
 };
 
 /**
