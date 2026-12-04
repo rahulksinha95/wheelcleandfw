@@ -4,6 +4,18 @@ import Nav from "@/components/nav";
 import Footer from "@/components/footer";
 import Chatbot from "@/components/chatbot";
 import "./globals.css";
+import FloatingBookButton from "@/components/floating-book-button";
+
+export default function RootLayout({ children }) {
+  return (
+    <html>
+      <body>
+        {children}
+        <FloatingBookButton />
+      </body>
+    </html>
+  );
+}
 
 const sora = Sora({
   variable: "--font-sora",
