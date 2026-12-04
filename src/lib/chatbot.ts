@@ -233,7 +233,7 @@ export const INTENTS: Intent[] = [
     patterns:
       /book|schedule|appointment|sign ?up|reserve|set (me|us) up|get (my|our|a) (clean|service)|ready to (go|start)/i,
     reply: {
-      text: "Let's get you cleaned up! 🧼 Fill out the scheduling form — pick your tier, add any extras, and we'll reach out ASAP to set up your on-site cleaning. It takes about a minute.",
+      text: "Let's get you cleaned up! 🧼 Fill out the scheduling form — pick your tier, add any extras, and we'll reach out ASAP to confirm your on-site cleaning. It takes about a minute.",
       actions: [SCHEDULE_ACTION, CALL_ACTION],
     },
   },
@@ -241,7 +241,7 @@ export const INTENTS: Intent[] = [
     id: "deals",
     patterns: /deals|coupon|coupons|promo|promos|cheaper|sales/i,
     reply: {
-      text: "Good news! This month, get a Standard clean for only $59! That's a full mwheelchair cleaning AND detailing service done at-your-door!
+      text: "Good news! This month, get a Standard clean for only $59! That's a full mwheelchair cleaning AND detailing service done at-your-door!",
       actions: [
 			{ label: "Tell me about the Standard", kind: "ask", value: "What's in the Standard clean?" },
         SCHEDULE_ACTION,
