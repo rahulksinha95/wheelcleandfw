@@ -70,42 +70,34 @@ export default function Chatbot() {
     botRespond(trimmed);
   };
 
-  const handleAction = (action: ChatAction) => {
-    if (action.kind === "ask") {
-      push({ from: "user", text: action.value });
-      botRespond(action.value);
-    } else if (action.kind === "schedule") {
-      window.location.href = action.value;
-    } else if (action.kind === "tel") {
-      window.location.href = action.value;
-		const handleAction = (action: ChatAction) => {
-  const asString = (val: string | string[]) =>
-    Array.isArray(val) ? val[0] : val;
+    const handleAction = (action: ChatAction) => {
+    const asString = (val: string | string[]) =>
+      Array.isArray(val) ? val[0] : val;
 
-  if (action.kind === "ask") {
-    const text = asString(action.value);
-    push({ from: "user", text });
-    botRespond(text);
-  } else if (action.kind === "schedule") {
-    window.location.href = asString(action.value);
-  } else if (action.kind === "tel") {
-    window.location.href = asString(action.value);
-  } else if (action.kind === "service") {
-    const cities = Array.isArray(action.value)
-      ? action.value.join(", ")
-      : action.value;
-    push({
-      from: "bot",
-      text: `We serve the following areas: ${cities}. A $25 travel fee applies outside this list. Want to book?`,
-      actions: [
-        { label: "Book a cleaning", kind: "schedule", value: "/schedule" },
-        { label: `Call ${CONTACT.phoneDisplay}`, kind: "tel", value: CONTACT.phoneHref },
-      ],
-    });
-  } else {
-    window.open(asString(action.value), "_blank", "noopener");
-  }
-};
+    if (action.kind === "ask") {
+      const text = asString(action.value);
+      push({ from: "user", text });
+      botRespond(text);
+    } else if (action.kind === "schedule") {
+      window.location.href = asString(action.value);
+    } else if (action.kind === "tel") {
+      window.location.href = asString(action.value);
+    } else if (action.kind === "service") {
+      const cities = Array.isArray(action.value)
+        ? action.value.join(", ")
+        : action.value;
+      push({
+        from: "bot",
+        text: `We serve the following areas: ${cities}. A $25 travel fee applies outside this list. Want to book?`,
+        actions: [
+          { label: "Book a cleaning", kind: "schedule", value: "/schedule" },
+          { label: `Call ${CONTACT.phoneDisplay}`, kind: "tel", value: CONTACT.phoneHref },
+        ],
+      });
+    } else {
+      window.open(asString(action.value), "_blank", "noopener");
+    }
+  };
 
   return (
     <>
