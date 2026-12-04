@@ -78,7 +78,19 @@ export default function Chatbot() {
       window.location.href = action.value;
     } else if (action.kind === "tel") {
       window.location.href = action.value;
-		} else if (action.kind === "service") {
+		const handleAction = (action: ChatAction) => {
+  const asString = (val: string | string[]) =>
+    Array.isArray(val) ? val[0] : val;
+
+  if (action.kind === "ask") {
+    const text = asString(action.value);
+    push({ from: "user", text });
+    botRespond(text);
+  } else if (action.kind === "schedule") {
+    window.location.href = asString(action.value);
+  } else if (action.kind === "tel") {
+    window.location.href = asString(action.value);
+  } else if (action.kind === "service") {
     const cities = Array.isArray(action.value)
       ? action.value.join(", ")
       : action.value;
@@ -91,7 +103,6 @@ export default function Chatbot() {
       ],
     });
   } else {
-    // link
     window.open(asString(action.value), "_blank", "noopener");
   }
 };
